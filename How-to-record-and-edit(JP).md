@@ -2,7 +2,7 @@
 1. オーディオ・インターフェースにマイクを繋ぐ
 2. オーディオ・インターフェースの USB 端子を Mac に繋ぐ
 3. オーディオ・インターフェースの電源を入れる
-4. Mac に [dexfm-template.band.zip](https://github.com/dexfm/dex.fm/files/1319795/template20170919.zip) をダウンロードして解凍しておく
+4. Mac に [dexfm-template.band.zip](https://github.com/dexfm/dex.fm/files/1691422/template20180110.zip) をダウンロードして解凍しておく
 5. Mac の GarageBand を立ち上げ、 dexfm-template.band を開く
 6. 左上の + ボタンをクリックし、Input を3つ追加していく、USB が繋がっていれば、Input 候補が表示されるはずなので、Input 1~3 を選ぶ
    
